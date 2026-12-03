@@ -1,0 +1,8 @@
+name: portfolio-oceane-vincent
+services:
+  portfolio:
+    build: .
+    container_name: portfolio-oceane-vincent
+    ports:
+      - "8103:80"
+    restart: unless-stopped
